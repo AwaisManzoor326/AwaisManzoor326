@@ -1,61 +1,82 @@
-<h1 align="center">Hi 👋, I'm Awais Manzoor</h1>
-
-<h3 align="center">
-AI Intern | AI Implementation • Intelligent Automation • Business Analytics
-</h3>
-
+````markdown
 <p align="center">
-Passionate about building AI-powered applications, LLM-based solutions, and intelligent automation systems that solve real-world problems.
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,20,24,30&text=Awais%20Manzoor&fontSize=50&fontColor=ffffff&desc=AI%20Intern%20%7C%20AI%20Implementation%20%E2%80%A2%20Automation%20%E2%80%A2%20Business%20Analytics&descAlignY=65&animation=fadeIn"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AwaisManzoor326">
-    <img src="https://komarev.com/ghpvc/?username=AwaisManzoor326&label=Profile%20Views&color=0e75b6&style=flat" />
-  </a>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=B57EDC&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Awais+Manzoor;AI+Intern+at+EcoZindagi;Building+Practical+AI+Solutions;LLMs+%7C+Automation+%7C+Business+Analytics;Always+Learning+Something+New+%F0%9F%9A%80" />
+</p>
+
+<p align="center">
+<a href="https://komarev.com/ghpvc/?username=AwaisManzoor326">
+<img src="https://komarev.com/ghpvc/?username=AwaisManzoor326&label=Profile+Views&color=8A2BE2&style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/AwaisManzoor326?tab=followers">
+<img src="https://img.shields.io/github/followers/AwaisManzoor326?style=for-the-badge&color=8A2BE2"/>
+</a>
+
+<img src="https://img.shields.io/badge/Open%20To-Opportunities-8A2BE2?style=for-the-badge"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-- 🎓 BS Computer Science Student
-- 💼 AI Intern at **EcoZindagi**
-- 🤖 Working on **AI Implementation, Intelligent Automation & Business Analytics**
-- 🌱 Currently learning **LLMs, Agentic AI, AI Automation & Business Analytics**
-- 💡 Interested in Artificial Intelligence, Machine Learning, Automation & Full Stack Development
-- 🚀 Passionate about solving real-world problems using AI
-- 📫 Reach me at **awaismeer019@gmail.com**
+🎓 BS Computer Science Student
+
+💼 AI Intern at **EcoZindagi**
+
+🤖 Working on **AI Implementation, Intelligent Automation & Business Analytics**
+
+🌱 Exploring
+
+- Large Language Models (LLMs)
+- AI Automation
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Business Analytics
+
+💡 Passionate about building AI-powered products that solve real-world problems.
+
+📫 **Email:** `awaismeer019@gmail.com`
+
+🌐 **Portfolio:** https://mygeneralportfolio.netlify.app/
+
+💼 **LinkedIn:** https://www.linkedin.com/in/awais-manzoor-2950362a4/
 
 ---
 
-## 🚀 Current Focus
+# 🚀 Current Focus
 
-- 🤖 LLM Applications
-- 🧠 AI Implementation
+- 🤖 AI Implementation
 - ⚡ Intelligent Automation
+- 🧠 LLM Applications
 - 📊 Business Analytics
-- 🔥 Agentic AI
 - 🐍 Python Development
+- 🚀 AI Product Development
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-### 💻 Languages
+## Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,javascript,html,css"/>
 </p>
 
-### 🤖 AI / ML
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+## AI / Machine Learning
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
 </p>
 
 **Also Working With**
 
-- LLMs
+- Large Language Models (LLMs)
 - Prompt Engineering
 - RAG
 - Hugging Face
@@ -63,50 +84,33 @@ Passionate about building AI-powered applications, LLM-based solutions, and inte
 - NumPy
 - Pandas
 - Matplotlib
-- Scikit-learn
+- Scikit-Learn
 - AI Automation
+- Business Analytics
 
 ---
 
-### 🌐 Web Development
+## Web Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind"/>
 </p>
 
 ---
 
-### ⚙️ Tools
+## Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman"/>
 </p>
 
 ---
 
-# 📌 Featured Projects
+# 🏆 GitHub Trophies
 
-## 🧠 DualMind Assistant
-
-AI-powered RAG Assistant capable of answering organization-specific queries using Large Language Models.
-
----
-
-## 🔐 Phishing Website Detection
-
-Machine Learning project for phishing URL detection using classification algorithms.
-
----
-
-## 🌐 Portfolio Website
-
-Personal portfolio showcasing projects, skills and achievements.
-
----
-
-## 🏫 SPS-BMS Frontend
-
-Modern responsive frontend developed for SPS-BMS.
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=AwaisManzoor326&theme=algolia&no-frame=true&no-bg=true&margin-w=15"/>
+</p>
 
 ---
 
@@ -114,50 +118,106 @@ Modern responsive frontend developed for SPS-BMS.
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AwaisManzoor326&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AwaisManzoor326&show_icons=true&theme=catppuccin_mocha&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisManzoor326&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisManzoor326&layout=compact&theme=catppuccin_mocha&hide_border=true"/>
 
 </p>
+
+---
+
+# 🔥 Contribution Streak
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AwaisManzoor326&theme=github-dark&hide_border=true"/>
-
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AwaisManzoor326&theme=catppuccin_mocha&hide_border=true"/>
 </p>
+
+---
+
+# 📈 Activity Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AwaisManzoor326&theme=react-dark&hide_border=true"/>
+</p>
+
+---
+
+# 💼 Featured Projects
+
+### 🧠 DualMind Assistant
+
+AI-powered Retrieval-Augmented Generation (RAG) assistant capable of answering organization-specific queries using Large Language Models.
+
+---
+
+### 🔐 Phishing Website Detection
+
+Machine Learning project that detects phishing websites using intelligent URL feature analysis.
+
+---
+
+### 🌐 Portfolio Website
+
+A responsive personal portfolio showcasing projects, skills, and achievements.
+
+---
+
+### 🏫 SPS-BMS Frontend
+
+Modern responsive frontend interface built for the SPS-BMS platform.
 
 ---
 
 # 🎯 2026 Goals
 
-- ✅ Build production-ready AI applications
+- ✅ Build Production-Ready AI Applications
 - ✅ Master AI Automation
 - ✅ Learn Agentic AI
 - ✅ Contribute to Open Source
-- ✅ Publish impactful AI Projects
+- ✅ Publish High-Quality AI Projects
+- ✅ Deploy AI Applications to Cloud
 
 ---
 
 # 🤝 Connect With Me
 
-<p align="left">
-<a href="https://www.linkedin.com/in/awais-manzoor-2950362a4/" target="blank">
-<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+<p align="center">
+
+<a href="https://www.linkedin.com/in/awais-manzoor-2950362a4/">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="https://mygeneralportfolio.netlify.app/" target="blank">
-<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://mygeneralportfolio.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <a href="mailto:awaismeer019@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 </p>
 
 ---
 
+# 🐍 Contribution Snake
+
+> **Enable the GitHub Action first**, then uncomment the following:
+
+```html
+<!--
 <p align="center">
-
-### 💡 *"Building practical AI solutions that create real-world impact."*
-
+<img src="https://raw.githubusercontent.com/AwaisManzoor326/AwaisManzoor326/output/github-contribution-grid-snake-dark.svg"/>
 </p>
+-->
+```
+
+---
+
+<p align="center">
+<i>"Building practical AI solutions that create real-world impact."</i>
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=12,20,24,30"/>
+</p>
+````
