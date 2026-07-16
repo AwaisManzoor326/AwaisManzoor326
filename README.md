@@ -1,4 +1,4 @@
-````markdown
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,20,24,30&text=Awais%20Manzoor&fontSize=50&fontColor=ffffff&desc=AI%20Intern%20%7C%20AI%20Implementation%20%E2%80%A2%20Automation%20%E2%80%A2%20Business%20Analytics&descAlignY=65&animation=fadeIn"/>
 </p>
@@ -197,20 +197,9 @@ Modern responsive frontend interface built for the SPS-BMS platform.
 
 </p>
 
----
-
-# 🐍 Contribution Snake
-
-> **Enable the GitHub Action first**, then uncomment the following:
-
-```html
-<!--
 <p align="center">
 <img src="https://raw.githubusercontent.com/AwaisManzoor326/AwaisManzoor326/output/github-contribution-grid-snake-dark.svg"/>
 </p>
--->
-```
-
 ---
 
 <p align="center">
@@ -220,4 +209,4 @@ Modern responsive frontend interface built for the SPS-BMS platform.
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=12,20,24,30"/>
 </p>
-````
+
