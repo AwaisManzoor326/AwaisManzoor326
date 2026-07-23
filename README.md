@@ -187,7 +187,7 @@ Modern responsive frontend interface built for the SPS-BMS platform.
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="https://mygeneralportfolio.netlify.app/">
+<a href="https://awaismanzoor-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
